@@ -145,7 +145,9 @@ dependencies {
     implementation 'androidx.preference:preference:1.1.1'
     implementation 'androidx.recyclerview:recyclerview:1.2.1'
     implementation "androidx.viewpager2:viewpager2:1.0.0"
-    implementation 'com.amulyakhare:com.amulyakhare.textdrawable:1.0.1'
+
+    implementation project(':textdrawable')
+    // implementation 'com.amulyakhare:com.amulyakhare.textdrawable:1.0.1'
     implementation 'com.caverock:androidsvg-aar:1.4'
     implementation 'com.github.avito-tech:krop:0.52'
     implementation "com.github.bumptech.glide:annotations:${glideVersion}"
@@ -166,7 +168,9 @@ dependencies {
     implementation 'de.psdev.licensesdialog:licensesdialog:2.2.0'
     // NOTE: this is kept at an old version on purpose (something in newer versions breaks the Authenticator Plus importer)
     implementation 'net.lingala.zip4j:zip4j:2.6.0'
-    implementation 'info.guardianproject.trustedintents:trustedintents:0.2'
+
+    implementation files('lib/trustedintents-0.2.jar')
+    // implementation 'info.guardianproject.trustedintents:trustedintents:0.2'
     implementation 'org.bouncycastle:bcprov-jdk15on:1.69'
 
     androidTestImplementation "androidx.test:core:${androidTestVersion}"
@@ -186,4 +190,5 @@ dependencies {
     testImplementation 'org.robolectric:robolectric:4.6.1'
 
     coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:1.1.5'
+
 }
